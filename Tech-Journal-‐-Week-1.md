@@ -1,5 +1,3 @@
-# Technical Journal - Week 1
-
 ## Reflection
 
 This week I set up my Technical Journal on GitHub and began documenting my first set of notes.
