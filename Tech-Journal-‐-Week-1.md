@@ -2,7 +2,7 @@
 
 This week I set up my Technical Journal on GitHub and began documenting my first set of notes.
 
-I completed an assignment on penetration testing methodology and included those takeaways here because they directly relate to the course goals.
+I completed an assignment on penetration testing methodology and included those takeaways here because they directly relate to the course goals. I learned one important lesson that I never knew before, which was when you download an application or a package, and you accidentally cancel said installation; then you **MAY** or may not have to restart all the way from the beginning, and you may have to find and remove the broken download. 
 
 ---
 
