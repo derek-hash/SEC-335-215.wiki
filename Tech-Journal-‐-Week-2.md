@@ -1,12 +1,12 @@
 ## Reflection
 
-This week I completed the Host Discovery lab, where I experimented with multiple techniques for finding live hosts on a subnet. I learned that host discovery isn't just about running one command — it requires comparing tools and analyzing packet behavior to really understand the results.
+This week, I completed the Host Discovery lab, where I experimented with multiple techniques for finding live hosts on a subnet. I learned that host discovery isn't just about running one command — it requires comparing tools and analyzing packet behavior to really understand the results.
 
-One lesson that stuck with me was how a script that looks fine at first can still miss hosts because of how its output is filtered. Adjusting my grep pattern from an exact match to `"64 bytes"` made the difference. I also gained more confidence with Wireshark after realizing that timestamp requests and "Destination Unreachable" messages are part of normal ICMP behavior, not necessarily errors.
+One lesson that stuck with me was how a script that looks fine at first can still miss hosts because of how its output is filtered. Adjusting my grep pattern from an exact match to `"64 bytes"` made the difference. I also gained more confidence with Wireshark after realizing that timestamp requests and "Destination Unreachable" messages are part of normal ICMP behavior, rather than necessarily indicating errors.
 
 ---
 
-## Host Discovery – Technical Documentation
+## Host Discovery 
 
 ### Objective
 
@@ -106,7 +106,7 @@ Confirmed online across all methods:
   * fping: fastest for big ranges
   * nmap: most flexible and feature-rich
   * Wireshark: best for protocol-level understanding
-* **Efficiency** – setting a 1-second timeout in the script saved runtime
+* **Efficiency** – Setting a 1-second timeout in the script saved runtime
 * **Permissions** – some scans require elevated privileges for full results
 
 ---
