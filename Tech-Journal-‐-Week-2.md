@@ -51,6 +51,7 @@ done
 
 echo "=================="
 echo "Scan is done"
+
 Purpose: Automates pings from .2 through .50, filters only live hosts, and records response times.
 
 fping Sweep
