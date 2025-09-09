@@ -90,7 +90,16 @@ Manual /dev/tcp: Educational, shows underlying mechanics
 Custom script: Good for learning automation
 nmap: Professional standard with advanced features
 
+***
 
+Important Commands learned through Assignment 2.2 - Port Scanning
 
+-A = is an aggressive scan that enables OS detection, version detection, script scanning, and traceroute all in one active scan.
+-sV = is a version detection, specifies the software and the version that is being run on each port.
+-sS = is a TCP SYN scan, it's also called a stealth scan, due to it sending SYN packets but not completing the TCP handshake.
+-p = is used to define what port you want to view
+
+VERY IMPORTANT
+Note to Self: You must enabled remote desktop on windows pc, or else nothing will work. Once that is done then you can proceed to connect to the pc!!! (I struggled for an hour then realized I didn't do this, once I did this it worked flawlessly)
 
 Last updated: Week 2 – Technical Journal
