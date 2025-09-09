@@ -49,7 +49,9 @@ for host in $(cat $hostfile); do
         fi
     done
 done
+
 Purpose: Scans multiple hosts and ports using /dev/tcp, provides CSV output with basic error handling.
+
 Manual TCP Connection
 bashecho "GET / HTTP/1.1\r\nHost: 10.0.5.20\r\n\r\n" > /dev/tcp/10.0.5.20/80
 Demonstrated manual HTTP request over TCP to observe complete handshake process.
