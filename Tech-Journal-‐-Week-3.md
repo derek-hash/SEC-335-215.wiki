@@ -6,7 +6,6 @@ This lab focused on DNS enumeration techniques to discover hosts and services wi
 ## Shell Scripts Developed
 
 ### Port Scanner
-**File:** [[PortScanner2.sh](https://github.com/derek-hash/SEC-335-215/blob/main/week2/scanning/PortScanner2.sh)](https://github.com/derek-hash/SEC-335-215/blob/main/week2/scanning/PortScanner2.sh)
 
 '''
 #!/bin/bash
@@ -33,7 +32,6 @@ done
 This script scans the entire /24 network for hosts with port 53 (DNS) open. The timeout command prevents hanging on unreachable hosts.
 
 ### Reverse DNS Lookup Script
-**File:** [[reverse-dns-lookup.sh](https://github.com/derek-hash/SEC-335-215/blob/main/week2/scanning/reverse-dns-lookup.sh)](https://github.com/derek-hash/SEC-335-215/blob/main/week2/scanning/reverse-dns-lookup.sh)
 
 '''
 #!/bin/bash
