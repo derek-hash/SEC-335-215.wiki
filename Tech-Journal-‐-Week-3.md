@@ -7,7 +7,7 @@ This lab focused on DNS enumeration techniques to discover hosts and services wi
 
 ### Port Scanner
 
-'''
+
 #!/bin/bash
 
 prefix="10.0.5"
@@ -27,13 +27,11 @@ do
 		echo "$ip,$port"
 	fi
 done
-'''
 
 This script scans the entire /24 network for hosts with port 53 (DNS) open. The timeout command prevents hanging on unreachable hosts.
 
 ### Reverse DNS Lookup Script
 
-'''
 #!/bin/bash
 
 # Script: reverse-dns-lookup.sh
@@ -68,7 +66,7 @@ for i in $(seq 1 254); do
         echo "$ip.in-addr.arpa name = $hostname"
     fi
 done
-'''
+
 
 Usage: `./reverse-dns-lookup.sh 10.0.5 10.0.5.22`
 
