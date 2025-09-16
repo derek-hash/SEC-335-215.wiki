@@ -1,13 +1,9 @@
-# DNS Enumeration Lab - Week 2
+Overview
 
-## Overview
 This lab focused on DNS enumeration techniques to discover hosts and services within the 10.0.5.0/24 network. DNS enumeration is a critical reconnaissance technique used to gather information about network infrastructure and identify potential targets.
 
-## Shell Scripts Developed
-
-### Port Scanner
-
-
+Shell Scripts Developed
+Port Scanner
 #!/bin/bash
 prefix="10.0.5"
 port=53
@@ -29,10 +25,11 @@ do
 	fi
 done
 
+
+Description:
 This script scans the entire /24 network for hosts with port 53 (DNS) open. The timeout command prevents hanging on unreachable hosts.
 
-### Reverse DNS Lookup Script
-
+Reverse DNS Lookup Script
 #!/bin/bash
 
 # Script: reverse-dns-lookup.sh
@@ -69,30 +66,44 @@ for i in $(seq 1 254); do
 done
 
 
-Usage: `./reverse-dns-lookup.sh 10.0.5 10.0.5.22`
+Usage:
 
-## Interactive Commands Used
+./reverse-dns-lookup.sh 10.0.5 10.0.5.22
 
-### nslookup Commands
-- **Basic DNS lookup:** `nslookup <hostname> <dns_server>`
-- **Reverse DNS lookup:** `nslookup <ip_address> <dns_server>`
-- **Zone transfer attempt:** `nslookup -type=AXFR <domain> <dns_server>`
+Interactive Commands Used
+nslookup Commands
 
-### nmap Commands
-- **Host discovery:** `sudo nmap -sn 10.0.5.0/24 -oG dns-servers2.txt`
-- **Reverse DNS enumeration:** `sudo nmap -sL 10.0.5.0/24 | grep -E "Nmap scan report"`
+Basic DNS lookup: nslookup <hostname> <dns_server>
 
-## Key Findings
-- Identified DNS server at 10.0.5.22
-- Discovered multiple hosts with reverse DNS entries in the shire.org domain
-- Port 53 was open on the DNS server for queries
-- Zone transfers were properly secured (failed as expected)
+Reverse DNS lookup: nslookup <ip_address> <dns_server>
 
-## Network Hosts Discovered
-- 10.0.5.1 - mail.shire.org
-- 10.0.5.4 - www.shire.org  
-- 10.0.5.22 - dns-server.shire.org
-- Multiple other hosts in the shire.org domain
+Zone transfer attempt: nslookup -type=AXFR <domain> <dns_server>
+
+nmap Commands
+
+Host discovery: sudo nmap -sn 10.0.5.0/24 -oG dns-servers2.txt
+
+Reverse DNS enumeration: sudo nmap -sL 10.0.5.0/24 | grep -E "Nmap scan report"
+
+Key Findings
+
+Identified DNS server at 10.0.5.22.
+
+Discovered multiple hosts with reverse DNS entries in the shire.org domain.
+
+Port 53 was open on the DNS server for queries.
+
+Zone transfers were properly secured (attempts failed as expected).
+
+Network Hosts Discovered
+
+10.0.5.1 — mail.shire.org
+
+10.0.5.4 — www.shire.org
+
+10.0.5.22 — dns-server.shire.org
+
+Multiple other hosts in the shire.org domain
 
 ## Security Implications
 DNS enumeration reveals network topology and naming conventions, providing valuable reconnaissance information for both defensive and offensive security operations.
