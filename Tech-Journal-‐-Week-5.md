@@ -258,3 +258,8 @@ hydra -l user.name -P wordlist.txt ssh://10.0.5.21 -t 4
 3. **Patience with SSH** - SSH brute forcing is inherently slower, adjust expectations
 4. **Quality over quantity** - Smaller, well-curated wordlists outperform large generic ones
 5. **Documentation matters** - These credentials will be needed later in the course
+
+---
+## Reflection
+1. My passwords are not guessable, surely someone could sit behind their computer and spam passwords but it would take a while if not forever, for them to actually guess mine.
+2. I can improve my password tradecraft by creating different passwords with unique characters and numbers. Additionally, capitalizing random points in the password can help protect against certain attacks.
