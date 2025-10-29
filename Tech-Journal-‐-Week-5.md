@@ -258,17 +258,6 @@ git pull origin main
 
 ---
 
-## Deliverable 7: Journal Entry
-
-Create a wiki page documenting:
-- Notes on using CEWL
-- Notes on using rsmangler with parameters
-- Any issues encountered and how they were resolved
-- Notes on hydra/medusa/ncrack usage
-- Successfully cracked credentials (save for later use!)
-
----
-
 ## Deliverable 8: Reflection Questions
 
 Answer these questions:
