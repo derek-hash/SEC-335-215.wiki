@@ -153,3 +153,6 @@ user flag → sudo su root → root access
 - **CVE-2018-12613** - phpMyAdmin LFI leading to RCE
 - **Password reuse** - Same password for phpMyAdmin and system user
 - **Sudo privileges** - gandalf user could escalate to root with password
+
+### Reflection:
+- **Overall** - I had some trouble finding an exploit but once I found it, the rest just worked by itself.
