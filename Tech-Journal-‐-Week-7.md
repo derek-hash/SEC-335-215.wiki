@@ -1,6 +1,5 @@
 # SEC-335 Lab 7.1 - Exploiting Pippin - Technical Journal
 **Derek Aquino**  
-**Date: November 2, 2025**
 
 ---
 
