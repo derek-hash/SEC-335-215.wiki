@@ -1,6 +1,5 @@
 # SEC-335 Tech Journal: Linux Permission Vulnerabilities Lab
-**Author:** Derek Aquino  
-**Date:** December 4, 2025  
+**Author:** Derek Aquino   
 **Lab:** Class Activity 10.1 - Linux Permission Vulnerabilities
 
 ---
