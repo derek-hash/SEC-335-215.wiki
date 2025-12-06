@@ -262,7 +262,12 @@ git pull origin main
 
 Answer these questions:
 1. Are your own passwords guessable?
+No they aren't
 2. Are they repeated over multiple systems and services?
+Possibly
 3. Are they included in lists such as rockyou?
+No
 4. How can you improve your password tradecraft?
+Make it longer and add special characters throughout
 5. What are you doing right?
+Using special characters and longer passwords to make it more difficult to crack
